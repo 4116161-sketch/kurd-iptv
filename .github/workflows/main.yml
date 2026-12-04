@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o kurdish_iptv_v11_fixed.zip
+        run: unzip -o kurdish_iptv_v12.zip
       - uses: actions/setup-java@v4
         with:
           java-version: '17'
