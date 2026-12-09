@@ -24,19 +24,19 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Extract kurdish_iptv_v31.zip if needed
+      - name: Extract kurdish_iptv_v32.zip if needed
         run: |
-          if [ -f "kurdish_iptv_v31.zip" ]; then
-            unzip -o kurdish_iptv_v31.zip
+          if [ -f "kurdish_iptv_v32.zip" ]; then
+            unzip -o kurdish_iptv_v32.zip
           fi
 
-      - name: Build Debug APK
-        run: gradle assembleDebug --stacktrace
+      - name: Build Release APK
+        run: gradle assembleRelease --stacktrace
 
       - name: Rename APK
         run: |
           mkdir -p output
-          cp app/build/outputs/apk/debug/app-debug.apk output/KurdIPTV.apk
+          cp app/build/outputs/apk/release/app-release.apk output/KurdIPTV.apk
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
