@@ -1,4 +1,4 @@
-name: Build KurdIPTV APK
+name: Build AWEZA TV APK
 
 on:
   push:
@@ -24,10 +24,10 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Extract kurdish_iptv_v32.zip if needed
+      - name: Extract kurdish_iptv_v33.zip if needed
         run: |
-          if [ -f "kurdish_iptv_v32.zip" ]; then
-            unzip -o kurdish_iptv_v32.zip
+          if [ -f "kurdish_iptv_v33.zip" ]; then
+            unzip -o kurdish_iptv_v33.zip
           fi
 
       - name: Build Release APK
@@ -36,10 +36,10 @@ jobs:
       - name: Rename APK
         run: |
           mkdir -p output
-          cp app/build/outputs/apk/release/app-release.apk output/KurdIPTV.apk
+          cp app/build/outputs/apk/release/app-release.apk output/AWEZA_TV.apk
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: KurdIPTV-APK
-          path: output/KurdIPTV.apk
+          name: AWEZA_TV-APK
+          path: output/AWEZA_TV.apk
