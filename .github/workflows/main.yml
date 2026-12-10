@@ -24,10 +24,10 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Extract kurdish_iptv_v36.zip if needed
+      - name: Extract kurdish_iptv_v37.zip if needed
         run: |
-          if [ -f "kurdish_iptv_v36.zip" ]; then
-            unzip -o kurdish_iptv_v36.zip
+          if [ -f "kurdish_iptv_v37.zip" ]; then
+            unzip -o kurdish_iptv_v37.zip
           fi
 
       - name: Build Release APK
