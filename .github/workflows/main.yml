@@ -20,14 +20,14 @@ jobs:
           distribution: 'temurin'
 
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v3
+        uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
 
-      - name: Extract kurdish_iptv_v33.zip if needed
+      - name: Extract kurdish_iptv_v34.zip if needed
         run: |
-          if [ -f "kurdish_iptv_v33.zip" ]; then
-            unzip -o kurdish_iptv_v33.zip
+          if [ -f "kurdish_iptv_v34.zip" ]; then
+            unzip -o kurdish_iptv_v34.zip
           fi
 
       - name: Build Release APK
@@ -41,5 +41,5 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: AWEZA_TV-APK
+          name: AWEZA_TV
           path: output/AWEZA_TV.apk
