@@ -26,8 +26,8 @@ jobs:
 
       - name: Extract kurdish_iptv_v46.zip if needed
         run: |
-          if [ -f "kurdish_iptv_v46.zip" ]; then
-            unzip -o kurdish_iptv_v46.zip
+          if [ -f "kurdish_iptv_v47.zip" ]; then
+            unzip -o kurdish_iptv_v47.zip
           fi
 
       - name: Build Release APK
