@@ -282,7 +282,7 @@ http://188.72.5.30:8080/alsard/555666/5239
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/irib_uhd_4k.png" group-title="هەواڵ و گشتی",iRiB UHD 4K
 https://live-aburayhan1107.telewebion.ir/ek/faratar/live/2160p/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="وەرزش",شەبەکەی وەرزش 9 ایران
-https://live-aburayhan1107.telewebion.ir/ek/varzesh/live/108050p/index.m3u8
+https://cp11.adabmedia.com/hls2/varzeshtest.m3u8
 #EXTINF:-1 tvg-logo="" group-title="وەرزش",شەبەکە3 ایران
 https://live-aburayhan1107.telewebion.ir/ek/tv3/live/108050p/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="وەرزش",Sport 1
