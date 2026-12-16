@@ -281,6 +281,16 @@ http://zavartv.badinan.xyz:1935/live/ZAVAR-TV/playlist.m3u8
 http://188.72.5.30:8080/alsard/555666/5239
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/irib_uhd_4k.png" group-title="هەواڵ و گشتی",iRiB UHD 4K
 https://live-aburayhan1107.telewebion.ir/ek/faratar/live/2160p/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="وەرزش",شەبەکەی وەرزش 9 ایران
+https://live-aburayhan1107.telewebion.ir/ek/varzesh/live/108050p/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="وەرزش",شەبەکە3 ایران
+https://live-aburayhan1107.telewebion.ir/ek/tv3/live/108050p/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="وەرزش",Sport 1
+https://live-aburayhan1101.telewebion.ir/ek/sport1/live/108050p/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="وەرزش",Sport 2
+https://live-aburayhan1109.telewebion.ir/ek/sport2/live/108050p/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="وەرزش",Sport 3
+https://live-aburayhan1108.telewebion.ir/ek/sport3/live/108050p/index.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS6.png" group-title="وەرزش",BeIN SPORTS 6 FHD
 http://188.72.5.30:8080/alsard/555666/199
 #EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS5.png" group-title="وەرزش",BeIN SPORTS 5 FHD
@@ -310,7 +320,7 @@ http://188.72.5.30:8080/alsard/555666/5225
 #EXTINF:-1 tvg-logo="http://194.163.160.164/AL.RABIAA/AL.RABIAA.SPORT.2.png" group-title="وەرزش",AL RABIAA Sport ᴴᴰ
 http://188.72.5.30:8080/alsard/555666/11428
 #EXTINF:-1 tvg-logo="http://194.163.160.164/ARABI/IRAQIA.png" group-title="وەرزش",Iraqia Sport ᴴᴰ
-http://188.72.5.30:8080/alsard/555666/10453
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDISTAN.SPORT.png" group-title="وەرزش",Kurdisan Sportᴴᴰ
 http://188.72.5.30:8080/alsard/555666/5182
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/ava_sport2.png" group-title="وەرزش",AVA SPORT 2
