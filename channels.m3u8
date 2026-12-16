@@ -1,0 +1,325 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/RUDAW.png" group-title="هەواڵ و گشتی",Rudaw HD
+https://live.rudaw.net/hls/rudaw-tv/stream_1080p.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/K24.png" group-title="هەواڵ و گشتی",K24 HD
+http://188.72.5.30:8080/alsard/555666/5174
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT.png" group-title="هەواڵ و گشتی",NRT1 HD
+http://188.72.5.30:8080/alsard/555666/5202
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/channel8.png" group-title="هەواڵ و گشتی",CHANNEL8 ᴴᴰ
+https://live.channel8.com/Channel8-Kurdish/index.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/AVA.ENTERTAINMENT.png" group-title="هەواڵ و گشتی",AVA HD
+http://188.72.5.30:8080/alsard/555666/5257
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDSAT.NEWS.png" group-title="هەواڵ و گشتی",KurdSat news HD
+http://188.72.5.30:8080/alsard/555666/5186
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDISTAN.png" group-title="هەواڵ و گشتی",KurdistanTV
+http://188.72.5.30:8080/alsard/555666/5183
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/zagros24.png" group-title="هەواڵ و گشتی",Zagros 24 HD
+https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24-avc1_2500000=10002,mp4a_128000=20000.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/SPEDA.png" group-title="هەواڵ و گشتی",Speda ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/10454
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/PAYAM.png" group-title="هەواڵ و گشتی",Payam HD
+http://188.72.5.30:8080/alsard/555666/6157
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/GALI.KURDISTAN.png" group-title="هەواڵ و گشتی",GKurdistan  HD
+http://188.72.5.30:8080/alsard/555666/5168
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDSAT.png" group-title="هەواڵ و گشتی",KurdSat HD
+http://188.72.5.30:8080/alsard/555666/5185
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT2.png" group-title="دراما و خێزانی",NRT2 HD
+http://188.72.5.30:8080/alsard/555666/5258
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDMAX.SORANI.png" group-title="دراما و خێزانی",KurdMax HD
+http://188.72.5.30:8080/alsard/555666/5264
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDMAXSHOW.SORANI.png" group-title="دراما و خێزانی",KurdMax Show HD
+http://188.72.5.30:8080/alsard/555666/5263
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ZED.png" group-title="فلیم و دراما",Zed TV HD
+http://188.72.5.30:8080/alsard/555666/5245
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/QALAM.ALL.png" group-title="فلیم و دراما",QALLAM ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/9253
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NEWLINE.png" group-title="فلیم و دراما",NewLine1 HD
+http://188.72.5.30:8080/alsard/555666/5204
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NEWLINE2.png" group-title="فلیم و دراما",NewLine2 HD
+http://188.72.5.30:8080/alsard/555666/5205
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NEWLINE.MOVIES.png" group-title="فلیم و دراما",Newline Moviesᴴᴰ
+http://188.72.5.30:8080/alsard/555666/13324
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NEWLINE.BOLLYWOOD.png" group-title="فلیم و دراما",Newline Bollywoodᴴᴰ
+http://188.72.5.30:8080/alsard/555666/13321
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NEWLINE.DRAMA.png" group-title="فلیم و دراما",Newline Dramaᴴᴰ
+http://188.72.5.30:8080/alsard/555666/13320
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/RENG.png" group-title="فلیم و دراما",Reng HD
+http://188.72.5.30:8080/alsard/555666/5216
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NIGA.FAMILY.png" group-title="فلیم و دراما",Niga Familyᴴᴰ
+http://188.72.5.30:8080/alsard/555666/10514
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/soran_ent.png" group-title="دراما و خێزانی",SoranEntertainment HD
+http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ASTERA.FAMILY.png" group-title="فلیم و دراما",Astera Family
+http://188.72.5.30:8080/alsard/555666/5133
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ASTERA.SHOW.png" group-title="فلیم و دراما",Astera Show
+http://188.72.5.30:8080/alsard/555666/5135
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ZNAR.png" group-title="هەواڵ و گشتی",ZNAR
+http://188.72.5.30:8080/alsard/555666/5248
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/QALAT.png" group-title="هەواڵ و گشتی",Qalat TV
+http://188.72.5.30:8080/alsard/555666/5213
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_37d370a7.png" group-title="دراما و خێزانی",Barin Family
+http://baskhd.ddns.net:40/live/BarinfamilyHD/chunklist_w1434696152.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/DERWAZE.png" group-title="هەواڵ و گشتی",Derwaze TV
+http://188.72.5.30:8080/alsard/555666/5155
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ARO.FAMILY.png" group-title="دراما و خێزانی",Aro Family
+http://188.72.5.30:8080/alsard/555666/5125
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KHAK.png" group-title="هەواڵ و گشتی",Khak TV
+http://188.72.5.30:8080/alsard/555666/9212
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/SPEDA.DRAMA.png" group-title="فلیم و دراما",Speda  Drama
+http://188.72.5.30:8080/alsard/555666/5234
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/BMC.png" group-title="هەواڵ و گشتی",BMC HD
+http://188.72.5.30:8080/alsard/555666/5138
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/RASAN.png" group-title="هەواڵ و گشتی",Rasan Tv HD
+http://188.72.5.30:8080/alsard/555666/5215
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NISHTIMANYMN.png" group-title="هەواڵ و گشتی",Nishtmany Mn
+http://188.72.5.30:8080/alsard/555666/5209
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/HALABJA.png" group-title="هەواڵ و گشتی",Halabja ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/10510
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ROZH.png" group-title="هەواڵ و گشتی",Rozh HD
+http://188.72.5.30:8080/alsard/555666/5218
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/RANIA.png" group-title="هەواڵ و گشتی",Ranya Tv HD
+http://188.72.5.30:8080/alsard/555666/5214
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/DIMEN.png" group-title="هەواڵ و گشتی",Diman HD
+http://188.72.5.30:8080/alsard/555666/5158
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/BABOLY.png" group-title="هەواڵ و گشتی",Baboly Tv
+http://188.72.5.30:8080/alsard/555666/5139
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/BINAR.png" group-title="هەواڵ و گشتی",Binar HD
+http://188.72.5.30:8080/alsard/555666/5145
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/CIHAN.png" group-title="هەواڵ و گشتی",Cihan HD
+http://188.72.5.30:8080/alsard/555666/5147
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/JAMAWAR.png" group-title="هەواڵ و گشتی",Jamawar TV
+http://188.72.5.30:8080/alsard/555666/5171
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURD.png" group-title="هەواڵ و گشتی",Kurdana ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/10515
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_bf7ddd01.png" group-title="هەواڵ و گشتی",LAWAN HD
+http://188.72.5.30:8080/alsard/555666/5192
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KALAPUR.png" group-title="هەواڵ و گشتی",Kalapur
+http://188.72.5.30:8080/alsard/555666/5175
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/SRUSHT.png" group-title="هەواڵ و گشتی",SRUSHT HD
+http://188.72.5.30:8080/alsard/555666/5235
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_5f97c886.png" group-title="هەواڵ و گشتی",Kordistai Iran ᴴᴰ
+https://live-azd1102.telewebion.com/ek/kordestan/live/576p/index.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ASTERA.CULTUR.png" group-title="هەواڵ و گشتی",Astera Kultur HD
+http://188.72.5.30:8080/alsard/555666/5131
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/AMOZHGARY.png" group-title="ئایینی",Amozhgary TV HD
+http://188.72.5.30:8080/alsard/555666/5123
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/BANGXWAZ.png" group-title="ئایینی",Bangawaz ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/5141
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT4.png" group-title="ئایینی",NRT 4 HD
+http://188.72.5.30:8080/alsard/555666/5260
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/MIHRAB.png" group-title="ئایینی",Mihrab HD
+http://188.72.5.30:8080/alsard/555666/5200
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/AMOZHGARY.png" group-title="ئایینی",A.Amozhgary
+http://188.72.5.30:8080/alsard/555666/5119
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/TASAWUF.png" group-title="ئایینی",Tasawf HD
+http://188.72.5.30:8080/alsard/555666/5237
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NOOR.png" group-title="ئایینی",Noor HD
+http://188.72.5.30:8080/alsard/555666/5210
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ASMAN.png" group-title="ئایینی",Asman TV
+http://188.72.5.30:8080/alsard/555666/5128
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/JUDI.png" group-title="ئایینی",Judi Tv HD
+http://188.72.5.30:8080/alsard/555666/5173
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/BASK.png" group-title="ئایینی",Bask ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/5142
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/sunna_hd.png" group-title="ئایینی",Sunna HD
+https://sunnattv.radiosunnat.net/live/rsunnat/index.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KOMAL.RANYA.png" group-title="ئایینی",Komal Ranya
+http://188.72.5.30:8080/alsard/555666/5180
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/UTV.png" group-title="ئایینی",U TV
+http://188.72.5.30:8080/alsard/555666/5238
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/QALAM.KIDS.png" group-title="ئایینی",Qallam Aeeni ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/9252
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/afarin_baxcha.png" group-title="منداڵان",Afarin Baxcha HD
+http://188.72.5.30:8080/alsard/555666/5299
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/afarin_kids.png" group-title="منداڵان",Afarin Kids
+http://188.72.5.30:8080/alsard/555666/5120
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/LOCAL.FIRST.png" group-title="منداڵان",First HD
+http://188.72.5.30:8080/alsard/555666/5162
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT3.png" group-title="منداڵان",NRT 3 Kids HD
+http://188.72.5.30:8080/alsard/555666/5259
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_e7a6b24c.png" group-title="منداڵان",Afarin Radio ᴴᴰ
+http://afarintv2.flashmediacast.com:1935/afarinTV/d1/livestream/chunklist_w426296387.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ASTERA.BABY.png" group-title="منداڵان",Astera Baby HD
+http://188.72.5.30:8080/alsard/555666/5130
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NIGA.KIDS.png" group-title="منداڵان",Niga Kids HD
+http://188.72.5.30:8080/alsard/555666/5207
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/newline_kids.png" group-title="منداڵان",Newline Kidsᴴᴰ
+http://188.72.5.30:8080/alsard/555666/10450
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_da3fae8c.png" group-title="منداڵان",Kidco.ᴴᴰ
+http://avrstream.com:1935/live/kidcohd/chunklist_w166244089.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/LD.ANIME.png" group-title="منداڵان",LD Anime
+http://188.72.5.30:8080/alsard/555666/5187
+#EXTINF:-1 tvg-logo="https://cdn.bio.link/uploads/profile_pictures/2023-07-30/ykJlj0ZlggfCvIX4YXbPZ38u8qxejHid.png" group-title="منداڵان",4Anime
+http://188.72.5.30:8080/alsard/555666/5117
+#EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.BARAIM.HD.png" group-title="منداڵان",Baraem Tv
+http://188.72.5.30:8080/alsard/555666/5144
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/JOJO.MAMA.png" group-title="منداڵان",JoJo MaMa
+http://188.72.5.30:8080/alsard/555666/5172
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/QALAM.KIDS.png" group-title="منداڵان",Qallam Kids.ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/9250
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_f25ead6f.png" group-title="منداڵان",Ch4teen Kids ᴴᴰ
+http://ch14.tv/live/ch4teenkids/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/KIDS.VIP.png" group-title="منداڵان",Kids ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/8505
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/DASINYA.KIDS.png" group-title="منداڵان",Dasinya kids
+http://188.72.5.30:8080/alsard/555666/5151
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDMAX.PAPULA.png" group-title="منداڵان",Kurdmax Pepula
+http://188.72.5.30:8080/alsard/555666/10512
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDMAX.PAPULA.png" group-title="منداڵان",KurdMax Pepwla ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/10512
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/K24.DOC.png" group-title="دۆکیومێنتاری",K24 Ducomentaryᴴᴰ
+http://188.72.5.30:8080/alsard/555666/10511
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_f4f498ff.png" group-title="دراما و خێزانی",Baha Entertainment
+http://188.72.5.30:8080/alsard/555666/5140
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/RENG.DOCUMENTARY.png" group-title="دۆکیومێنتاری",Reng Document HD
+http://188.72.5.30:8080/alsard/555666/5217
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ASTERA.DOCUMENTARY.png" group-title="دۆکیومێنتاری",Astera Documentary HD
+http://188.72.5.30:8080/alsard/555666/5132
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/mmn.png" group-title="دۆکیومێنتاری",MMN Documentary HD
+http://mmn.mypsx.net:1935/live/mmnhddocumentary/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ONE.png" group-title="هەواڵ و گشتی",One TV
+http://188.72.5.30:8080/alsard/555666/5211
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/SIMA.DOCUMENTARY.png" group-title="دۆکیومێنتاری",Sima Documentary HD
+http://188.72.5.30:8080/alsard/555666/5230
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/QALAM.GEOGRAPHIC.png" group-title="دۆکیومێنتاری",Qallam Docomentary HD
+http://188.72.5.30:8080/alsard/555666/9251
+#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/AMAZON.DOCUMENTRY.png" group-title="دۆکیومێنتاری",Documentary 1
+http://188.72.5.30:8080/alsard/555666/6556
+#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/AMAZON.DOCUMENTRY.png" group-title="دۆکیومێنتاری",Documentary 2
+http://188.72.5.30:8080/alsard/555666/6577
+#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/AMAZON.DOCUMENTRY.png" group-title="دۆکیومێنتاری",Documentary 3
+http://188.72.5.30:8080/alsard/555666/6557
+#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/AMAZON.DOCUMENTRY.png" group-title="دۆکیومێنتاری",Documentary 4
+http://188.72.5.30:8080/alsard/555666/6560
+#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/AMAZON.DOCUMENTRY.png" group-title="دۆکیومێنتاری",Documentary 5
+http://188.72.5.30:8080/alsard/555666/6562
+#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/AMAZON.DOCUMENTRY.png" group-title="دۆکیومێنتاری",Documentary 6
+http://188.72.5.30:8080/alsard/555666/6563
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_970aee7f.png" group-title="دۆکیومێنتاری",Documentary 7
+http://188.72.5.30:8080/alsard/555666/6564
+#EXTINF:-1 tvg-logo="http://194.163.160.164/OSN/OSN.NATIONAL.GEOGRAPHIC.WILD.png" group-title="دۆکیومێنتاری",Nat Geo Wild
+http://188.72.5.30:8080/alsard/555666/5098
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/mmn.png" group-title="میوزیک",MMN Clip.ᴴᴰ
+http://mmn.mypsx.net:1935/live/mmnhdclip/chunklist_w807896386.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/mmn.png" group-title="دراما و خێزانی",MMN Show.ᴴᴰ
+http://mmn.mypsx.net:1935/live/mmnhddshow/playlist.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_95e50279.png" group-title="میوزیک",4 Kurd.ᴴᴰ
+https://4kuhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/DASINYA.MUSIC.png" group-title="میوزیک",Dasinya Music ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/5152
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/DERWAZE.png" group-title="میوزیک",Derwaza Music
+http://188.72.5.30:8080/alsard/555666/5156
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ava.png" group-title="ئایینی",Avar ᴴᴰ
+http://avrstream.com:1935/live/AvarTv/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/LD.KURDCINEMA.png" group-title="فلیم و دراما",LD Kurdcinema
+http://188.72.5.30:8080/alsard/555666/5181
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ASTERA.MOVIES.png" group-title="فلیم و دراما",Astera Movies HD
+http://188.72.5.30:8080/alsard/555666/5134
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NIGA.MOVIES.png" group-title="فلیم و دراما",Niga Movies HD
+http://188.72.5.30:8080/alsard/555666/5208
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/mmn.png" group-title="فلیم و دراما",MMN Action.ᴴᴰ
+http://mmn.mypsx.net:1935/live/mmnhdaction/chunklist_w1529194683.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_a852cb21.png" group-title="فلیم و دراما",Barin Movies ᴴᴰ
+http://baskhd.ddns.net:40/live//barinmovieSHD/chunklist_w240043487.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ZED.PLUS.png" group-title="فلیم و دراما",Zed Plusᴴᴰ
+http://188.72.5.30:8080/alsard/555666/5246
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_615fd7ce.png" group-title="فلیم و دراما",Sima Movies HD
+http://188.72.5.30:8080/alsard/555666/5231
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/mmn.png" group-title="فلیم و دراما",MMN MOVIES ᴴᴰ
+http://mmn.mypsx.net:1935/live/mmnhdmovies/playlist.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_0586c3c4.png" group-title="هەواڵ و گشتی",Hormzyar  ᴴᴰ
+http://avrstream.com:1935/live/HormzyarHD/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ALA.png" group-title="هەواڵ و گشتی",Ala tv ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/5122
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/FOX.png" group-title="فیلمەکان",Fox ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/5163
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_7664d611.png" group-title="هەواڵ و گشتی",ShNa ᴴᴰ
+http://shnatv.ddns.net:1935/live/shnatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/SILEMANI.png" group-title="ئایینی",Slemani ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/5233
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_795e3efa.png" group-title="هەواڵ و گشتی",walla ᴴᴰ
+https://live20.bozztv.com/giatv/giatv-wallatv88/wallatv88/chunks.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/GARYANMEDIA.png" group-title="هەواڵ و گشتی",Garyan ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/10516
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_1ce5f2c0.png" group-title="هەواڵ و گشتی",EuroKurd ᴴᴰ
+http://baskhd.ddns.net:40/live/Eurokurd/index.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/MINARA.png" group-title="ئایینی",Minara ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/5201
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/kalhur_tv.png" group-title="هەواڵ و گشتی",Kalhur TV ᴴᴰ
+https://183.giatvcdn.com/giatv/giatv-kalhurtv_h88/kalhurtv_h88/playlist.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/kurd_channel_new.png" group-title="هەواڵ و گشتی",Kurd Channel.ᴴᴰ
+https://kurdchhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_1d5fec6a.png" group-title="هەواڵ و گشتی",Infinity ᴴᴰ
+https://cdn.karwan.tv/infinity-tv/index.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_9b48539c.png" group-title="هەواڵ و گشتی",SozTV HD
+https://183.giatvcdn.com/giatv/giatv-sozetv/sozetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/SILEMANI.png" group-title="ئایینی",Slemani HD
+http://188.72.5.30:8080/alsard/555666/5233
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NISHTIMANYMN.png" group-title="هەواڵ و گشتی",Nishtmani Mn
+http://188.72.5.30:8080/alsard/555666/5209
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_84811e31.png" group-title="ئایینی",BK4 ᴴᴰ
+http://85.237.89.6:9590/live/bk4tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/mihrab.png" group-title="ئایینی",MihrabFM ᴴᴰ
+http://bblserver.ddns.net:1935/live/mihrabfm/playlist.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_8157f6f6.png" group-title="ئایینی",SHAR ᴴᴰ
+http://avrstream.com:1935/live/SHARTV/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KOMAL.png" group-title="ئایینی",Komal HD
+http://188.72.5.30:8080/alsard/555666/5179
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_6ddd065f.png" group-title="ئایینی",FarmodaTV ᴴᴰ
+http://avrstream.com:1935/live/FarmodaTV/playlist.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_3c6fa476.png" group-title="ئایینی",Ashti ᴴᴰ
+http://avrstream.com:1935/live/AshtiTV/media_w1732842089.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_a6b53c11.png" group-title="ئایینی",Sada ᴴᴰ
+http://baskhd.ddns.net:40/live/sadatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/esra2_hd.png" group-title="ئایینی",Esra 2 ᴴᴰ
+https://183.giatvcdn.com/giatv/giatv-esra2hd_kamalblbas/esra2hd_kamalblbas/playlist.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_fea4582b.png" group-title="ئایینی",Imk ᴴᴰ
+http://imkhd.ddns.net:1935/live/imkhd/playlist.m3u8
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_cfd36f8e.png" group-title="ئایینی",ZEVER ᴴᴰ
+http://zavartv.badinan.xyz:1935/live/ZAVAR-TV/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/U2.TV.png" group-title="ئایینی",UTV 2ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/5239
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/irib_uhd_4k.png" group-title="هەواڵ و گشتی",iRiB UHD 4K
+https://live-aburayhan1107.telewebion.ir/ek/faratar/live/2160p/index.m3u8
+#EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS6.png" group-title="وەرزش",BeIN SPORTS 6 FHD
+http://188.72.5.30:8080/alsard/555666/199
+#EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS5.png" group-title="وەرزش",BeIN SPORTS 5 FHD
+http://188.72.5.30:8080/alsard/555666/198
+#EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS4.png" group-title="وەرزش",BeIN SPORTS 4 FHD
+http://188.72.5.30:8080/alsard/555666/197
+#EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS3.png" group-title="وەرزش",BeIN SPORTS 3 FHD
+http://188.72.5.30:8080/alsard/555666/196
+#EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS2.png" group-title="وەرزش",BeIN SPORTS 2 FHD
+http://188.72.5.30:8080/alsard/555666/195
+#EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS1.png" group-title="وەرزش",BeIN SPORTS 1 FHD
+http://188.72.5.30:8080/alsard/555666/194
+#EXTINF:-1 tvg-logo="http://194.163.160.164/ARABI/AL.Thmanyah.png" group-title="وەرزش",AL Thamania 2
+http://188.72.5.30:8080/alsard/555666/11364
+#EXTINF:-1 tvg-logo="http://194.163.160.164/ARABI/AL.Thmanyah.png" group-title="وەرزش",AL Thamania 1
+http://188.72.5.30:8080/alsard/555666/11363
+#EXTINF:-1 tvg-logo="http://194.163.160.164/STARZPLAY/AD.SPORT.ASIA2.png" group-title="وەرزش",AD SPORTS PREMUIM 2 4K
+http://188.72.5.30:8080/alsard/555666/6494
+#EXTINF:-1 tvg-logo="http://194.163.160.164/STARZPLAY/AD.SPORT.PREMUIM1.4K.png" group-title="وەرزش",AD SPORTS PREMUIM 1 4K
+http://188.72.5.30:8080/alsard/555666/325
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/SEE.SPORT3.png" group-title="وەرزش",Penjwin Sport HD3
+http://188.72.5.30:8080/alsard/555666/5227
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/SEE.SPORT.png" group-title="وەرزش",Penjwin Sport HD2
+http://188.72.5.30:8080/alsard/555666/5226
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/SEE.SPORT.png" group-title="وەرزش",Penjwin Sport HD1
+http://188.72.5.30:8080/alsard/555666/5225
+#EXTINF:-1 tvg-logo="http://194.163.160.164/AL.RABIAA/AL.RABIAA.SPORT.2.png" group-title="وەرزش",AL RABIAA Sport ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/11428
+#EXTINF:-1 tvg-logo="http://194.163.160.164/ARABI/IRAQIA.png" group-title="وەرزش",Iraqia Sport ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/10453
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDISTAN.SPORT.png" group-title="وەرزش",Kurdisan Sportᴴᴰ
+http://188.72.5.30:8080/alsard/555666/5182
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ava_sport2.png" group-title="وەرزش",AVA SPORT 2
+http://188.72.5.30:8080/alsard/555666/13323
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/LD.SPORT.png" group-title="وەرزش",LD Sport
+http://188.72.5.30:8080/alsard/555666/5190
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/LD.SPORT.png" group-title="وەرزش",LD SPORT CHEAK
+http://188.72.5.30:8080/alsard/555666/10513
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ava_sport1.png" group-title="وەرزش",Ava Sport ᴴᴰ
+http://188.72.5.30:8080/alsard/555666/8791
+#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT.SPORT.png" group-title="وەرزش",NRT SPORT HD
+http://188.72.5.30:8080/alsard/555666/5203
