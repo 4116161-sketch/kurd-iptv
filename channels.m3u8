@@ -130,9 +130,9 @@ http://188.72.5.30:8080/alsard/555666/5238
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/QALAM.KIDS.png" group-title="ئایینی",Qallam Aeeni ᴴᴰ
 http://188.72.5.30:8080/alsard/555666/9252
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/afarin_baxcha.png" group-title="منداڵان",Afarin Baxcha HD
-http://188.72.5.30:8080/alsard/555666/5299
+http://afarintv2.flashmediacast.com:1935/afarinTV/livestream/index.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/afarin_kids.png" group-title="منداڵان",Afarin Kids
-http://188.72.5.30:8080/alsard/555666/5120
+http://afarintv.flashmediacast.com:1935/afarinTV/livestream/chunklist_w1725025055.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/LOCAL.FIRST.png" group-title="منداڵان",First HD
 http://188.72.5.30:8080/alsard/555666/5162
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT3.png" group-title="منداڵان",NRT 3 Kids HD
