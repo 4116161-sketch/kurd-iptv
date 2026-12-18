@@ -229,8 +229,6 @@ http://188.72.5.30:8080/alsard/555666/5231
 http://mmn.mypsx.net:1935/live/mmnhdmovies/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/gewher_hd.jpg" group-title="دراما و خێزانی",Gewher HD
 https://gewher-hd.s.gy/gewher-hd.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/gewher_sport.jpg" group-title="وەرزش",Gewher Sport
-https://gewher-hd.s.gy/gewher-live-sport.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_0586c3c4.png" group-title="هەواڵ و گشتی",Hormzyar  ᴴᴰ
 http://avrstream.com:1935/live/HormzyarHD/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ALA.png" group-title="هەواڵ و گشتی",Ala tv ᴴᴰ
@@ -325,6 +323,8 @@ http://188.72.5.30:8080/alsard/555666/5225
 http://188.72.5.30:8080/alsard/555666/11428
 #EXTINF:-1 tvg-logo="http://194.163.160.164/ARABI/IRAQIA.png" group-title="وەرزش",Iraqia Sport ᴴᴰ
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/gewher_sport.jpg" group-title="وەرزش",Gewher Sport
+https://gewher-hd.s.gy/gewher-live-sport.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDISTAN.SPORT.png" group-title="وەرزش",Kurdisan Sportᴴᴰ
 http://188.72.5.30:8080/alsard/555666/5182
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/ava_sport2.png" group-title="وەرزش",AVA SPORT 2
