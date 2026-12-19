@@ -283,6 +283,10 @@ http://imkhd.ddns.net:1935/live/imkhd/playlist.m3u8
 http://zavartv.badinan.xyz:1935/live/ZAVAR-TV/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/U2.TV.png" group-title="ئایینی",UTV 2ᴴᴰ
 http://188.72.5.30:8080/alsard/555666/5239
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/iraqia_kurdish.jpg" group-title="هەواڵ و گشتی",Al Iraqiya Kurdish
+https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/iraqia_syriac.jpg" group-title="هەواڵ و گشتی",Al Iraqiya Syriac
+https://imn-live.esite-lab.com/hls/iraqia-syriac.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/irib_uhd_4k.png" group-title="هەواڵ و گشتی",iRiB UHD 4K
 https://live-aburayhan1107.telewebion.ir/ek/faratar/live/2160p/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="وەرزش",شەبەکەی وەرزش 9 ایران
