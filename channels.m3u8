@@ -333,12 +333,12 @@ https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 https://gewher-hd.s.gy/gewher-live-sport.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDISTAN.SPORT.png" group-title="وەرزش",Kurdisan Sportᴴᴰ
 http://188.72.5.30:8080/alsard/555666/5182
-#EXTINF:-1 tvg-logo="file:///android_asset/logos/ava_sport2.png" group-title="وەرزش",AVA SPORT 2
-http://188.72.5.30:8080/alsard/555666/13323
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/LD.SPORT.png" group-title="وەرزش",LD Sport
 http://188.72.5.30:8080/alsard/555666/5190
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/LD.SPORT.png" group-title="وەرزش",LD SPORT CHEAK
 http://188.72.5.30:8080/alsard/555666/10513
+#EXTINF:-1 tvg-logo="file:///android_asset/logos/ava_sport2.png" group-title="وەرزش",AVA SPORT 2
+http://188.72.5.30:8080/alsard/555666/13323
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/ava_sport1.png" group-title="وەرزش",Ava Sport ᴴᴰ
 http://188.72.5.30:8080/alsard/555666/8791
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT.SPORT.png" group-title="وەرزش",NRT SPORT HD
