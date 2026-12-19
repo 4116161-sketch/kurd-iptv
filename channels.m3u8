@@ -98,7 +98,7 @@ http://188.72.5.30:8080/alsard/555666/5175
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/SRUSHT.png" group-title="هەواڵ و گشتی",SRUSHT HD
 http://188.72.5.30:8080/alsard/555666/5235
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_5f97c886.png" group-title="هەواڵ و گشتی",Kordistai Iran ᴴᴰ
-https://live-azd1102.telewebion.com/ek/kordestan/live/576p/index.m3u8
+https://ncdn.telewebion.ir/kordestan/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ASTERA.CULTUR.png" group-title="هەواڵ و گشتی",Astera Kultur HD
 http://188.72.5.30:8080/alsard/555666/5131
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/AMOZHGARY.png" group-title="ئایینی",Amozhgary TV HD
