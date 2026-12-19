@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/RUDAW.png" group-title="هەواڵ و گشتی",Rudaw HD
 https://live.rudaw.net/hls/rudaw-tv/stream_1080p.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/K24.png" group-title="هەواڵ و گشتی",K24 HD
-http://188.72.5.30:8080/alsard/555666/5174
+https://hlspackager.akamaized.net/live/DB/K24/HLS/K24-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT.png" group-title="هەواڵ و گشتی",NRT1 HD
 http://188.72.5.30:8080/alsard/555666/5202
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/channel8.png" group-title="هەواڵ و گشتی",CHANNEL8 ᴴᴰ
@@ -22,7 +22,7 @@ http://188.72.5.30:8080/alsard/555666/6157
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/GALI.KURDISTAN.png" group-title="هەواڵ و گشتی",GKurdistan  HD
 http://188.72.5.30:8080/alsard/555666/5168
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDSAT.png" group-title="هەواڵ و گشتی",KurdSat HD
-http://188.72.5.30:8080/alsard/555666/5185
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT2.png" group-title="دراما و خێزانی",NRT2 HD
 http://188.72.5.30:8080/alsard/555666/5258
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDMAX.SORANI.png" group-title="دراما و خێزانی",KurdMax HD
@@ -60,7 +60,7 @@ http://188.72.5.30:8080/alsard/555666/5213
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_37d370a7.png" group-title="دراما و خێزانی",Barin Family
 http://baskhd.ddns.net:40/live/BarinfamilyHD/chunklist_w1434696152.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/DERWAZE.png" group-title="هەواڵ و گشتی",Derwaze TV
-http://188.72.5.30:8080/alsard/555666/5155
+http://188.72.5.30:8080/alsard/status 555666/5155
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ARO.FAMILY.png" group-title="دراما و خێزانی",Aro Family
 http://188.72.5.30:8080/alsard/555666/5125
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KHAK.png" group-title="هەواڵ و گشتی",Khak TV
@@ -78,7 +78,7 @@ http://188.72.5.30:8080/alsard/555666/10510
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ROZH.png" group-title="هەواڵ و گشتی",Rozh HD
 http://188.72.5.30:8080/alsard/555666/5218
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/RANIA.png" group-title="هەواڵ و گشتی",Ranya Tv HD
-http://188.72.5.30:8080/alsard/555666/5214
+https://ranyatv.avrstream.com/RanyaTV/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/DIMEN.png" group-title="هەواڵ و گشتی",Diman HD
 http://188.72.5.30:8080/alsard/555666/5158
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/BABOLY.png" group-title="هەواڵ و گشتی",Baboly Tv
