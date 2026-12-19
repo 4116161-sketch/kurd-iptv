@@ -107,6 +107,8 @@ http://188.72.5.30:8080/alsard/555666/5123
 http://188.72.5.30:8080/alsard/555666/5141
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT4.png" group-title="ئایینی",NRT 4 HD
 http://188.72.5.30:8080/alsard/555666/5260
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/quran_live.png" group-title="ئایینی",کەناڵی قورئان
+https://quran-live.rekopalany22.workers.dev/live.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/MIHRAB.png" group-title="ئایینی",Mihrab HD
 http://188.72.5.30:8080/alsard/555666/5200
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/AMOZHGARY.png" group-title="ئایینی",A.Amozhgary
