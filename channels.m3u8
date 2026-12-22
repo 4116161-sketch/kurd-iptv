@@ -115,8 +115,8 @@ http://188.72.5.30:8080/alsard/555666/5200
 http://188.72.5.30:8080/alsard/555666/5119
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/TASAWUF.png" group-title="ئایینی",Tasawf HD
 http://188.72.5.30:8080/alsard/555666/5237
-#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NOOR.png" group-title="ئایینی",Noor HD
-http://188.72.5.30:8080/alsard/555666/5210
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/noor_hd.jpg" group-title="ئایینی",Noor HD
+https://183.giatvcdn.com/giatv/giatv-onetvnoor/onetvnoor/chunks.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ASMAN.png" group-title="ئایینی",Asman TV
 http://188.72.5.30:8080/alsard/555666/5128
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/JUDI.png" group-title="ئایینی",Judi Tv HD
