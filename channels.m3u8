@@ -343,3 +343,5 @@ http://188.72.5.30:8080/alsard/555666/13323
 http://188.72.5.30:8080/alsard/555666/8791
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT.SPORT.png" group-title="وەرزش",NRT SPORT HD
 http://188.72.5.30:8080/alsard/555666/5203
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/aweza_sport.jpg" group-title="وەرزش",AWEZA SPORT
+offline://awezasport
