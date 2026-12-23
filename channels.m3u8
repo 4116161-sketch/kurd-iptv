@@ -289,15 +289,15 @@ https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
 https://imn-live.esite-lab.com/hls/iraqia-syriac.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/irib_uhd_4k.png" group-title="هەواڵ و گشتی",iRiB UHD 4K
 https://live-aburayhan1107.telewebion.ir/ek/faratar/live/2160p/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="وەرزش",شەبەکەی وەرزش 9 ایران
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/Irib_varzesh_tv_logo.png" group-title="وەرزش",شەبەکەی وەرزش 9 ایران
 https://cp11.adabmedia.com/hls2/varzeshtest.m3u8
-#EXTINF:-1 tvg-logo="" group-title="وەرزش",شەبەکە3 ایران
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/irib_tv3.jpg" group-title="وەرزش",شەبەکە3 ایران
 https://live-aburayhan1107.telewebion.ir/ek/tv3/live/108050p/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="وەرزش",Sport 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/tw_sport.png" group-title="وەرزش",Sport 1
 https://live-aburayhan1101.telewebion.ir/ek/sport1/live/108050p/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="وەرزش",Sport 2
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/tw_sport.png" group-title="وەرزش",Sport 2
 https://live-aburayhan1109.telewebion.ir/ek/sport2/live/108050p/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="وەرزش",Sport 3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/tw_sport.png" group-title="وەرزش",Sport 3
 https://live-aburayhan1108.telewebion.ir/ek/sport3/live/108050p/index.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS6.png" group-title="وەرزش",BeIN SPORTS 6 FHD
 http://188.72.5.30:8080/alsard/555666/199
