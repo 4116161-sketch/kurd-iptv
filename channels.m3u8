@@ -8,7 +8,7 @@ http://188.72.5.30:8080/alsard/555666/5202
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/channel8.png" group-title="هەواڵ و گشتی",CHANNEL8 ᴴᴰ
 https://live.channel8.com/Channel8-Kurdish/index.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/AVA.ENTERTAINMENT.png" group-title="هەواڵ و گشتی",AVA HD
-http://188.72.5.30:8080/alsard/555666/5257
+http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDSAT.NEWS.png" group-title="هەواڵ و گشتی",KurdSat news HD
 http://188.72.5.30:8080/alsard/555666/5186
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KURDISTAN.png" group-title="هەواڵ و گشتی",KurdistanTV
