@@ -261,8 +261,8 @@ https://183.giatvcdn.com/giatv/giatv-sozetv/sozetv/playlist.m3u8
 http://188.72.5.30:8080/alsard/555666/5233
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NISHTIMANYMN.png" group-title="هەواڵ و گشتی",Nishtmani Mn
 http://188.72.5.30:8080/alsard/555666/5209
-#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_84811e31.png" group-title="ئایینی",BK4 ᴴᴰ
-http://85.237.89.6:9590/live/bk4tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/oneplus_hd.png" group-title="ئایینی",Oneplus HD
+https://183.giatvcdn.com/giatv/giatv-oneplus/oneplus/chunks.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/mihrab.png" group-title="ئایینی",MihrabFM ᴴᴰ
 http://bblserver.ddns.net:1935/live/mihrabfm/playlist.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_8157f6f6.png" group-title="ئایینی",SHAR ᴴᴰ
