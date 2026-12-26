@@ -57,8 +57,8 @@ http://188.72.5.30:8080/alsard/555666/5135
 http://188.72.5.30:8080/alsard/555666/5248
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/QALAT.png" group-title="هەواڵ و گشتی",Qalat TV
 http://188.72.5.30:8080/alsard/555666/5213
-#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_37d370a7.png" group-title="دراما و خێزانی",Barin Family
-http://baskhd.ddns.net:40/live/BarinfamilyHD/chunklist_w1434696152.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/mix_kurdy.jpg" group-title="کوردی",Mix Kurdy HD
+http://avrstream.com:1935/live/Mix-kurdy/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/DERWAZE.png" group-title="هەواڵ و گشتی",Derwaze TV
 http://188.72.5.30:8080/alsard/status 555666/5155
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ARO.FAMILY.png" group-title="دراما و خێزانی",Aro Family
