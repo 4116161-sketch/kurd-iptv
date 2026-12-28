@@ -309,6 +309,8 @@ https://live-aburayhan1101.telewebion.ir/ek/sport1/live/108050p/index.m3u8
 https://live-aburayhan1109.telewebion.ir/ek/sport2/live/108050p/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/tw_sport.png" group-title="وەرزش",Sport 3
 https://live-aburayhan1108.telewebion.ir/ek/sport3/live/108050p/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/sports_2_live.jpg" group-title="وەرزش",Sports 2 Live HD
+https://pepsi.abntv.live/hls/4spstream.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS6.png" group-title="وەرزش",BeIN SPORTS 6 FHD
 http://188.72.5.30:8080/alsard/555666/199
 #EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS5.png" group-title="وەرزش",BeIN SPORTS 5 FHD
