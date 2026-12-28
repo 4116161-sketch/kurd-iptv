@@ -207,6 +207,10 @@ http://188.72.5.30:8080/alsard/555666/6563
 http://188.72.5.30:8080/alsard/555666/6564
 #EXTINF:-1 tvg-logo="http://194.163.160.164/OSN/OSN.NATIONAL.GEOGRAPHIC.WILD.png" group-title="دۆکیومێنتاری",Nat Geo Wild
 http://188.72.5.30:8080/alsard/555666/5098
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/raf_tv.jpg" group-title="کوردی",RAF TV HD
+https://183.giatvcdn.com/ssh101/ssh101/raftv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/halwest_tv.jpg" group-title="کوردی",Halwest TV HD
+https://halwest-live.ai.studio/api/iptv/live.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/mmn.png" group-title="میوزیک",MMN Clip.ᴴᴰ
 http://mmn.mypsx.net:1935/live/mmnhdclip/chunklist_w807896386.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/mmn.png" group-title="دراما و خێزانی",MMN Show.ᴴᴰ
