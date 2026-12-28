@@ -123,8 +123,8 @@ https://183.giatvcdn.com/giatv/giatv-onetvnoor/onetvnoor/chunks.m3u8
 http://188.72.5.30:8080/alsard/555666/5128
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/JUDI.png" group-title="ئایینی",Judi Tv HD
 http://188.72.5.30:8080/alsard/555666/5173
-#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/BASK.png" group-title="ئایینی",Bask ᴴᴰ
-http://188.72.5.30:8080/alsard/555666/5142
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/bask_hd.jpg" group-title="کوردی",Bask HD
+http://baskhd.ddns.net:40/live/baskhd/playlist.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/sunna_hd.png" group-title="ئایینی",Sunna HD
 https://sunnattv.radiosunnat.net/live/rsunnat/index.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/KOMAL.RANYA.png" group-title="ئایینی",Komal Ranya
