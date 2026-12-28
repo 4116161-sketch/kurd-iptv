@@ -225,8 +225,8 @@ http://188.72.5.30:8080/alsard/555666/5134
 http://188.72.5.30:8080/alsard/555666/5208
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/mmn.png" group-title="فلیم و دراما",MMN Action.ᴴᴰ
 http://mmn.mypsx.net:1935/live/mmnhdaction/chunklist_w1529194683.m3u8
-#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_a852cb21.png" group-title="فلیم و دراما",Barin Movies ᴴᴰ
-http://baskhd.ddns.net:40/live//barinmovieSHD/chunklist_w240043487.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/barin_movies.jpg" group-title="فیلم",Barin Movies HD
+https://cdn.karwan.tv/barin-movies/index.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ZED.PLUS.png" group-title="فلیم و دراما",Zed Plusᴴᴰ
 http://188.72.5.30:8080/alsard/555666/5246
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_615fd7ce.png" group-title="فلیم و دراما",Sima Movies HD
