@@ -99,11 +99,11 @@ http://188.72.5.30:8080/alsard/555666/5192
 http://188.72.5.30:8080/alsard/555666/5175
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/SRUSHT.png" group-title="هەواڵ و گشتی",SRUSHT HD
 http://188.72.5.30:8080/alsard/555666/5235
-https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/kordistan_iran_tv.jpg
-https://ncdn.telewebion.ir/kordestan/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/kordistan_iran_tv.jpg" group-title="کوردی",Kordistan Iran TV
+https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/kordestan/live/576p/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/mahabad_tv.jpg" group-title="کوردی",Mahabad TV
 https://ncdn.telewebion.ir/mahabad/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/zagros_tv.jpg" group-title="کوردی",Zagros TV (Kermanshah)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/zagros_tv.jpg" group-title="کوردی",Kermanshah TV
 https://live-aburayhan1101.telewebion.ir/ek/zagros/live/576p/index.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ASTERA.CULTUR.png" group-title="هەواڵ و گشتی",Astera Kultur HD
 http://188.72.5.30:8080/alsard/555666/5131
