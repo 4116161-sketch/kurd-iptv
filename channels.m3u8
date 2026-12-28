@@ -191,19 +191,19 @@ http://188.72.5.30:8080/alsard/555666/5211
 http://188.72.5.30:8080/alsard/555666/5230
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/QALAM.GEOGRAPHIC.png" group-title="دۆکیومێنتاری",Qallam Docomentary HD
 http://188.72.5.30:8080/alsard/555666/9251
-#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/AMAZON.DOCUMENTRY.png" group-title="دۆکیومێنتاری",Documentary 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/wild_amazon_1.jpg" group-title="دۆکیومێنتاری",Documentary 1
 http://188.72.5.30:8080/alsard/555666/6556
-#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/AMAZON.DOCUMENTRY.png" group-title="دۆکیومێنتاری",Documentary 2
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/wild_amazon_2.jpg" group-title="دۆکیومێنتاری",Documentary 2
 http://188.72.5.30:8080/alsard/555666/6577
-#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/AMAZON.DOCUMENTRY.png" group-title="دۆکیومێنتاری",Documentary 3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/wild_amazon_3.jpg" group-title="دۆکیومێنتاری",Documentary 3
 http://188.72.5.30:8080/alsard/555666/6557
-#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/AMAZON.DOCUMENTRY.png" group-title="دۆکیومێنتاری",Documentary 4
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/wild_amazon_4.jpg" group-title="دۆکیومێنتاری",Documentary 4
 http://188.72.5.30:8080/alsard/555666/6560
-#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/AMAZON.DOCUMENTRY.png" group-title="دۆکیومێنتاری",Documentary 5
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/wild_amazon_5.jpg" group-title="دۆکیومێنتاری",Documentary 5
 http://188.72.5.30:8080/alsard/555666/6562
-#EXTINF:-1 tvg-logo="http://194.163.160.164/CREATED.CHANNEL/AMAZON.DOCUMENTRY.png" group-title="دۆکیومێنتاری",Documentary 6
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/wild_amazon_6.jpg" group-title="دۆکیومێنتاری",Documentary 6
 http://188.72.5.30:8080/alsard/555666/6563
-#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_970aee7f.png" group-title="دۆکیومێنتاری",Documentary 7
+https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/wild_amazon_7.jpg
 http://188.72.5.30:8080/alsard/555666/6564
 #EXTINF:-1 tvg-logo="http://194.163.160.164/OSN/OSN.NATIONAL.GEOGRAPHIC.WILD.png" group-title="دۆکیومێنتاری",Nat Geo Wild
 http://188.72.5.30:8080/alsard/555666/5098
