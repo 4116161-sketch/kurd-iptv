@@ -203,7 +203,7 @@ http://188.72.5.30:8080/alsard/555666/6560
 http://188.72.5.30:8080/alsard/555666/6562
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/wild_amazon_6.jpg" group-title="دۆکیومێنتاری",Documentary 6
 http://188.72.5.30:8080/alsard/555666/6563
-https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/wild_amazon_7.jpg
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/wild_amazon_7.jpg" group-title="دۆکیومێنتاری",Documentary 7
 http://188.72.5.30:8080/alsard/555666/6564
 #EXTINF:-1 tvg-logo="http://194.163.160.164/OSN/OSN.NATIONAL.GEOGRAPHIC.WILD.png" group-title="دۆکیومێنتاری",Nat Geo Wild
 http://188.72.5.30:8080/alsard/555666/5098
