@@ -33,15 +33,15 @@ http://188.72.5.30:8080/alsard/555666/5263
 http://188.72.5.30:8080/alsard/555666/5245
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/QALAM.ALL.png" group-title="فلیم و دراما",QALLAM ᴴᴰ
 http://188.72.5.30:8080/alsard/555666/9253
-#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NEWLINE.png" group-title="فلیم و دراما",NewLine1 HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/new_tv.jpg" group-title="فلیم و دراما",NewLine1 HD
 http://188.72.5.30:8080/alsard/555666/5204
-#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NEWLINE2.png" group-title="فلیم و دراما",NewLine2 HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/new_2.jpg" group-title="فلیم و دراما",NewLine2 HD
 http://188.72.5.30:8080/alsard/555666/5205
-#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NEWLINE.MOVIES.png" group-title="فلیم و دراما",Newline Moviesᴴᴰ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/new_movies.jpg" group-title="فلیم و دراما",Newline Moviesᴴᴰ
 http://188.72.5.30:8080/alsard/555666/13324
-#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NEWLINE.BOLLYWOOD.png" group-title="فلیم و دراما",Newline Bollywoodᴴᴰ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/new_bollywood.jpg" group-title="فلیم و دراما",Newline Bollywoodᴴᴰ
 http://188.72.5.30:8080/alsard/555666/13321
-#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NEWLINE.DRAMA.png" group-title="فلیم و دراما",Newline Dramaᴴᴰ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/new_drama.jpg" group-title="فلیم و دراما",Newline Dramaᴴᴰ
 http://188.72.5.30:8080/alsard/555666/13320
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/RENG.png" group-title="فلیم و دراما",Reng HD
 http://188.72.5.30:8080/alsard/555666/5216
