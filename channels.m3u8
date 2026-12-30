@@ -141,11 +141,11 @@ http://188.72.5.30:8080/alsard/555666/9252
 http://m.live.net.sa:1935/live/quran/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/sunnah_tv.jpg" group-title="ئیسلامی",Sunnah TV HD
 http://m.live.net.sa:1935/live/sunnah/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/afarin_baxcha.jpg" group-title="منداڵان",Afarin Baxcha HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/baxcha_tv.jpg" group-title="منداڵان",Afarin Baxcha HD
 http://afarintv2.flashmediacast.com:1935/afarinTV/livestream/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/afarin_kids.jpg" group-title="منداڵان",Afarin Kids
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/kids_tv.jpg" group-title="منداڵان",Afarin Kids
 http://afarintv.flashmediacast.com:1935/afarinTV/livestream/chunklist_w1725025055.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/afarin_radio.jpg" group-title="منداڵان",Afarin Radio ᴴᴰ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/kids_radio.jpg" group-title="منداڵان",Afarin Radio ᴴᴰ
 https://afarintv2.flashmediacast.com/afarinTV/livestream2/playlist.m3u8
 #EXTINF:-1tvg-logo="http://194.163.160.164/KURDY/NRT3.png" group-title="منداڵان",NRT 3 Kids HD
 http://188.72.5.30:8080/alsard/555666/5259
