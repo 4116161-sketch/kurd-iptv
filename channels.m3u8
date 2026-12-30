@@ -150,7 +150,7 @@ http://188.72.5.30:8080/alsard/555666/5259
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/LOCAL.FIRST.png" group-title="منداڵان",First HD
 http://188.72.5.30:8080/alsard/555666/5162 
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_e7a6b24c.png" group-title="منداڵان",Afarin Radio ᴴᴰ
-http://afarintv2.flashmediacast.com:1935/afarinTV/d1/livestream/chunklist_w426296387.m3u8
+https://afarintv2.flashmediacast.com/afarinTV/livestream2/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/ASTERA.BABY.png" group-title="منداڵان",Astera Baby HD
 http://188.72.5.30:8080/alsard/555666/5130
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NIGA.KIDS.png" group-title="منداڵان",Niga Kids HD
