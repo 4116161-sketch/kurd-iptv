@@ -161,8 +161,6 @@ http://188.72.5.30:8080/alsard/555666/10450
 http://avrstream.com:1935/live/kidcohd/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/LD.ANIME.png" group-title="منداڵان",LD Anime
 http://188.72.5.30:8080/alsard/555666/5187
-#EXTINF:-1 tvg-logo="https://cdn.bio.link/uploads/profile_pictures/2023-07-30/ykJlj0ZlggfCvIX4YXbPZ38u8qxejHid.png" group-title="منداڵان",4Anime
-http://188.72.5.30:8080/alsard/555666/5117
 #EXTINF:-1 tvg-logo="http://194.163.160.164/BEIN/BEIN.BARAIM.HD.png" group-title="منداڵان",Baraem Tv
 http://188.72.5.30:8080/alsard/555666/5144
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/JOJO.MAMA.png" group-title="منداڵان",JoJo MaMa
@@ -275,8 +273,8 @@ https://kurdchhls.wns.live/hls/stream.m3u8
 https://cdn.karwan.tv/infinity-tv/index.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_9b48539c.png" group-title="هەواڵ و گشتی",SozTV HD
 https://183.giatvcdn.com/giatv/giatv-sozetv/sozetv/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/SILEMANI.png" group-title="ئایینی",Slemani HD
-http://188.72.5.30:8080/alsard/555666/5233
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/azhin_tv.jpg" group-title="منداڵان",Azhin TV
+http://188.72.5.30:8080/alsard/555666/5187
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NISHTIMANYMN.png" group-title="هەواڵ و گشتی",Nishtmani Mn
 http://188.72.5.30:8080/alsard/555666/5209
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/oneplus_hd.png" group-title="ئایینی",Oneplus HD
