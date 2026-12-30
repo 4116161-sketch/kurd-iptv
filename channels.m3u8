@@ -361,6 +361,10 @@ http://188.72.5.30:8080/alsard/555666/13323
 http://188.72.5.30:8080/alsard/555666/8791
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT.SPORT.png" group-title="وەرزش",NRT SPORT HD
 http://188.72.5.30:8080/alsard/555666/5203
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/nrt_sport.jpg" group-title="وەرزش",NRT Sport HD
+http://rahmmax.org:2052/22400103024712/84529037687385/601394
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/ava_sport.jpg" group-title="وەرزش",AVA Sport HD
+http://rahmmax.org:2052/22400103024712/84529037687385/601396
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/aweza_sport.jpg" group-title="وەرزش",AWEZA SPORT
 https://kalhurtv.s.gy/ALWANSPO1
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/aweza_sport.jpg" group-title="هەواڵ و گشتی",YouTube Test
