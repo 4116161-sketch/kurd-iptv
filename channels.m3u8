@@ -157,8 +157,8 @@ http://188.72.5.30:8080/alsard/555666/5130
 http://188.72.5.30:8080/alsard/555666/5207
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/newline_kids.png" group-title="منداڵان",Newline Kidsᴴᴰ
 http://188.72.5.30:8080/alsard/555666/10450
-#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_da3fae8c.png" group-title="منداڵان",Kidco.ᴴᴰ
-http://avrstream.com:1935/live/kidcohd/chunklist_w166244089.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/kidco_hd.jpg" group-title="منداڵان",Kidco HD
+http://avrstream.com:1935/live/kidcohd/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/LD.ANIME.png" group-title="منداڵان",LD Anime
 http://188.72.5.30:8080/alsard/555666/5187
 #EXTINF:-1 tvg-logo="https://cdn.bio.link/uploads/profile_pictures/2023-07-30/ykJlj0ZlggfCvIX4YXbPZ38u8qxejHid.png" group-title="منداڵان",4Anime
