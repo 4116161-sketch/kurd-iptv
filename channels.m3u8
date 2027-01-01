@@ -4,7 +4,7 @@ https://live.rudaw.net/hls/rudaw-tv/stream_1080p.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/K24.png" group-title="هەواڵ و گشتی",K24 HD
 https://hlspackager.akamaized.net/live/DB/K24/HLS/K24-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NRT.png" group-title="هەواڵ و گشتی",NRT1 HD
-http://188.72.5.30:8080/alsard/555666/5202
+https://hlspackager.akamaized.net/live/DB/NRT_HD/HLS/NRT_HD-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/channel8.png" group-title="هەواڵ و گشتی",CHANNEL8 ᴴᴰ
 https://live.channel8.com/Channel8-Kurdish/index.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/AVA.ENTERTAINMENT.png" group-title="هەواڵ و گشتی",AVA HD
