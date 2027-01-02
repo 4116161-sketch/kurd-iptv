@@ -269,6 +269,8 @@ http://188.72.5.30:8080/alsard/555666/5201
 https://183.giatvcdn.com/giatv/giatv-kalhurtv_h88/kalhurtv_h88/playlist.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/kurd_channel_new.png" group-title="هەواڵ و گشتی",Kurd Channel.ᴴᴰ
 https://kurdchhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/komala_tv.jpg" group-title="کوردی",Komala TV
+https://komhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_1d5fec6a.png" group-title="هەواڵ و گشتی",Infinity ᴴᴰ
 https://cdn.karwan.tv/infinity-tv/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/spi_hd.jpg" group-title="کوردی",SPI HD
@@ -301,6 +303,8 @@ http://imkhd.ddns.net:1935/live/imkhd/playlist.m3u8
 http://zavartv.badinan.xyz:1935/live/ZAVAR-TV/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/U2.TV.png" group-title="ئایینی",UTV 2ᴴᴰ
 http://188.72.5.30:8080/alsard/555666/5239
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/trt_kurdi.jpg" group-title="کوردی",TRT Kurdî HD
+https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/iraqia_kurdish.jpg" group-title="هەواڵ و گشتی",Al Iraqiya Kurdish
 https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/iraqia_syriac.jpg" group-title="هەواڵ و گشتی",Al Iraqiya Syriac
