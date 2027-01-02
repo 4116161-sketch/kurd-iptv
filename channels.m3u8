@@ -271,8 +271,10 @@ https://183.giatvcdn.com/giatv/giatv-kalhurtv_h88/kalhurtv_h88/playlist.m3u8
 https://kurdchhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_1d5fec6a.png" group-title="هەواڵ و گشتی",Infinity ᴴᴰ
 https://cdn.karwan.tv/infinity-tv/index.m3u8
-#EXTINF:-1 tvg-logo="file:///android_asset/logos/ch_9b48539c.png" group-title="هەواڵ و گشتی",SozTV HD
-https://183.giatvcdn.com/giatv/giatv-sozetv/sozetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/spi_hd.jpg" group-title="کوردی",SPI HD
+https://etawaf.com/k/spihd.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/soz_hd.jpg" group-title="کوردی",SOZ HD
+https://183.giatvcdn.com/giatv/giatv-sozetv/sozetv/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/4116161-sketch/kurd-iptv/main/logos/azhin_tv.jpg" group-title="هەواڵ و گشتی",Azhin TV
 http://188.72.5.30:8080/alsard/555666/5117
 #EXTINF:-1 tvg-logo="http://194.163.160.164/KURDY/NISHTIMANYMN.png" group-title="هەواڵ و گشتی",Nishtmani Mn
